@@ -68,6 +68,9 @@ ninja.data = [{
           section: "News",},{id: "news-our-paper-triaxialkv-has-been-accepted-to-neurips-2026",
           title: 'Our paper TriAxialKV has been accepted to NeurIPS 2026!',
           description: "",
+          section: "News",},{id: "news-our-paper-cacheflow-has-been-accepted-to-iclr-2027",
+          title: 'Our paper CacheFlow has been accepted to ICLR 2027!',
+          description: "",
           section: "News",},{
         id: 'social-email',
         title: 'email',
