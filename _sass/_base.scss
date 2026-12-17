@@ -742,6 +742,8 @@ footer.sticky-bottom {
         margin-bottom: 0.5rem;
 
         abbr {
+          min-width: 5.25em;
+          padding-inline: 0.5em;
           display: inline-block;
           background-color: var(--global-theme-color);
           margin-bottom: 0.5rem;
